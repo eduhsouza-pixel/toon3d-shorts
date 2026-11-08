@@ -1,0 +1,3 @@
+# Só para medir os tempos das palavras. O restante das ferramentas de áudio usa a biblioteca padrão.
+faster-whisper==1.2.1
+numpy>=2

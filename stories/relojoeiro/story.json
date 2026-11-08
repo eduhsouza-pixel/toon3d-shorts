@@ -1,0 +1,36 @@
+{
+  "id": "relojoeiro",
+  "title": "The Clockmaker",
+  "language": "en",
+  "duration": 32,
+  "voice": { "name": "Puck", "style": "Sly, intimate storyteller in American English." },
+  "audio": [
+    { "id": "voice", "src": "assets/audio/narration.wav", "start": 0, "duration": 30.85, "track": 10, "volume": 1 },
+    { "id": "ticks", "src": "assets/audio/tick-bed.wav", "start": 0, "duration": 29.47, "track": 11, "volume": 0.3 },
+    { "id": "sfx-whoosh-1", "src": "assets/audio/sfx/whoosh-a.wav", "start": 2.615, "duration": 0.75, "track": 12, "volume": 0.55 },
+    { "id": "sfx-lid", "src": "assets/audio/sfx/click.mp3", "start": 4.56, "duration": 0.36, "track": 13, "volume": 0.9 },
+    { "id": "sfx-whoosh-2", "src": "assets/audio/sfx/whoosh-b.wav", "start": 5.4, "duration": 0.65, "track": 12, "volume": 0.55 },
+    { "id": "sfx-coin", "src": "assets/audio/sfx/coin.mp3", "start": 6.805, "duration": 0.75, "track": 13, "volume": 0.5 },
+    { "id": "sfx-whoosh-3", "src": "assets/audio/sfx/whoosh-c.wav", "start": 8.78, "duration": 0.85, "track": 12, "volume": 0.55 },
+    { "id": "sfx-watch-day", "src": "assets/audio/sfx/click.mp3", "start": 14.62, "duration": 0.36, "track": 13, "volume": 0.7 },
+    { "id": "sfx-watch-night", "src": "assets/audio/sfx/click.mp3", "start": 17.2, "duration": 0.36, "track": 13, "volume": 0.7 },
+    { "id": "sfx-page", "src": "assets/audio/sfx/paper.mp3", "start": 18.2, "duration": 0.6, "mediaStart": 2.6, "track": 14, "volume": 0.7, "fadeOut": 0.12 },
+    { "id": "sfx-whoosh-4", "src": "assets/audio/sfx/whoosh-a.wav", "start": 17.985, "duration": 0.75, "track": 12, "volume": 0.45 },
+    { "id": "sfx-lock", "src": "assets/audio/sfx/lock.mp3", "start": 25.8, "duration": 0.55, "mediaStart": 0.15, "track": 13, "volume": 0.75, "fadeOut": 0.08 },
+    { "id": "sfx-door", "src": "assets/audio/sfx/door.mp3", "start": 26.05, "duration": 0.85, "mediaStart": 1.75, "track": 14, "volume": 0.6, "fadeOut": 0.25 }
+  ],
+  "captions": {
+    "groups": [
+      [0, 2, "A clockmaker"], [3, 5, "fixed every clock"], [6, 7, "in town"], [8, 9, "for free."],
+      [10, 11, "Wall clocks."], [12, 13, "Pocket watches."], [14, 15, "Even the"], [16, 17, "church tower."],
+      [18, 20, "He never charged"], [21, 23, "a single cent."], [24, 26, "People called him"], [27, 28, "a saint."],
+      [29, 31, "He even fixed"], [32, 34, "the watches of"], [35, 37, "the two guards"], [38, 40, "at the bank."],
+      [41, 42, "Every night,"], [43, 45, "the day guard"], [46, 48, "left at six."],
+      [49, 52, "And the night guard"], [53, 55, "arrived at six."],
+      [56, 58, "But that Friday,"], [59, 60, "one watch"], [61, 64, "ran ten minutes fast,"],
+      [65, 67, "and the other"], [68, 71, "ran ten minutes slow."],
+      [72, 73, "Twenty minutes."], [74, 74, "Nobody"], [75, 77, "at the bank."],
+      [78, 79, "On Monday,"], [80, 83, "the vault was empty,"], [84, 85, "except for"], [86, 88, "a little note:"]
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tick.mp3": { "license": "CC0 1.0", "title": "Clock ticking", "author": "olver", "source": "https://freesound.org/people/olver/sounds/130388" },
+  "whoosh.mp3": { "license": "CC0 1.0", "title": "whoosh_short_low.wav", "author": "DJT4NN3R", "source": "https://freesound.org/people/DJT4NN3R/sounds/449992" },
+  "whoosh-a.wav": { "license": "CC0 1.0", "title": "derivado de whoosh.mp3, +12 dB", "author": "DJT4NN3R", "source": "https://freesound.org/people/DJT4NN3R/sounds/449992" },
+  "whoosh-b.wav": { "license": "CC0 1.0", "title": "derivado de whoosh.mp3, mais agudo", "author": "DJT4NN3R", "source": "https://freesound.org/people/DJT4NN3R/sounds/449992" },
+  "whoosh-c.wav": { "license": "CC0 1.0", "title": "derivado de whoosh.mp3, mais grave", "author": "DJT4NN3R", "source": "https://freesound.org/people/DJT4NN3R/sounds/449992" },
+  "coin.mp3": { "license": "CC0 1.0", "title": "money4.wav", "author": "florian_reinke", "source": "https://freesound.org/people/florian_reinke/sounds/63523" },
+  "door.mp3": { "license": "CC0 1.0", "title": "gate big rusty metal door garage open heavy creak rattle.flac", "author": "kyles", "source": "https://freesound.org/people/kyles/sounds/637583" },
+  "paper.mp3": { "license": "CC BY 4.0", "title": "Papers Rustling", "author": "f4ngy", "source": "https://freesound.org/people/f4ngy/sounds/240789", "credit": "\"Papers Rustling\" by f4ngy is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/." },
+  "lock.mp3": { "license": "CC BY 4.0", "title": "MECHLock_clicky_noise_combination_lock.wav", "author": "DBS_Sounds", "source": "https://freesound.org/people/DBS_Sounds/sounds/613661", "credit": "\"MECHLock_clicky_noise_combination_lock.wav\" by DBS_Sounds is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/." },
+  "click.mp3": { "license": "biblioteca de efeitos do HyperFrames (click-soft); termos de redistribuição não verificados", "title": "click-soft", "author": "HyperFrames", "source": "https://hyperframes.heygen.com" }
+}

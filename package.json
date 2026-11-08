@@ -1,0 +1,17 @@
+{
+  "name": "toon3d-shorts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shorts verticais em 3D toon feitos só com código, sem modelo de vídeo.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "story": "node tools/story.mjs",
+    "doctor": "node tools/story.mjs doctor",
+    "pack": "node tools/story.mjs pack",
+    "test": "node tools/story.mjs test"
+  },
+  "devDependencies": {
+    "hyperframes": "0.9.23"
+  }
+}

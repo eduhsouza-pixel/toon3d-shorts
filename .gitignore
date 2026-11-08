@@ -1,0 +1,22 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.venv*/
+__pycache__/
+*.pyc
+dist/
+
+# Saídas e caches do HyperFrames
+renders/
+.hyperframes/
+.media/
+.thumbnails/
+.waveform-cache/
+
+# Etapas intermediárias da voz
+narration-raw.wav
+narration-tight.wav
+
+# História descartável do comando test
+stories/_teste/

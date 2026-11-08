@@ -1,0 +1,27 @@
+# Toon3D Shorts
+
+> Shorts verticais de cerca de 30 segundos em 3D toon, feitos só com código (Three.js e HyperFrames), sem modelo de vídeo.
+
+## Comece aqui
+
+- [Manual para agentes](AGENTS.md): regras, ordem de trabalho e comandos
+- [README](README.md): instalação e visão geral
+
+## Documentação
+
+- [Estilo](docs/ESTILO.md): cada escolha visual e sonora em números
+- [Roteiro](docs/ROTEIRO.md): estrutura de 30 segundos e regras de escrita
+- [Produção](docs/PRODUCAO.md): voz, tempos de palavra, sons e render
+- [Planos](docs/PLANOS.md): como escrever cada plano, com receitas de câmera
+- [API do kit](docs/API.md): funções, opções e o formato de story.json
+- [Revisão](docs/QA.md): o que olhar e problemas conhecidos
+- [HyperFrames](docs/HYPERFRAMES.md): o que o motor de render exige
+
+## Exemplo e modelo
+
+- [Exemplo completo](stories/relojoeiro/assets/world/film.js): filme de 32 segundos com 24 planos
+- [Modelo inicial](template/assets/world/film.js): filme curto para copiar e trocar
+
+## Para IA sem terminal
+
+- [Prompt para chat](prompts/chat-sem-terminal.md)
