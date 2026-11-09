@@ -103,3 +103,13 @@ Para texto, desenhe num `canvasTex` e aplique com `texMat`. Use as fontes `Cavea
 ## Mão em primeiro plano
 
 Para um objeto que acompanha a câmera, faça `scene.add(camera)` e pendure o grupo na câmera. O piloto usa isso para o foco alternar entre o relógio de pulso e a torre ao fundo (`watchVsTower`).
+
+## Pensar em 16:9
+
+- Com o mesmo `fov`, a altura do quadro não muda. Um plano escrito para 9:16 continua enquadrando o personagem do mesmo jeito e só revela mais dos lados.
+- Olhe os lados de cada plano: cenário que acaba, objeto escondido e porta aberta aparecem aqui.
+- Use o lado livre do quadro. O gancho pode ter o texto à esquerda e o personagem à direita, sobre fundo preto.
+- Mantenha o assunto acima da legenda, que fica em `top: 905`.
+- O plano médio pode subir para cerca de 2 s. Mural com cartões, tira de bilhetes e calendário seguram bem a narração explicativa.
+- Bilhete que fecha a cena precisa ocupar metade da altura do quadro. Texto escrito em cena não ganha legenda.
+- Quem carrega objeto deve andar de modo que a mão ocupada fique do lado da câmera.
