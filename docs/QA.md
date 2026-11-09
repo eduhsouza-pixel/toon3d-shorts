@@ -24,7 +24,7 @@ As imagens ficam em `stories/<h>/.hyperframes/artifacts/`, junto com uma `contac
 
 ## O que procurar em cada plano
 
-- O assunto está legível no celular, em 9:16, e acima da faixa da legenda.
+- O assunto está legível no celular, no formato do vídeo (9:16 ou 16:9), e acima da faixa da legenda.
 - Nada entra na frente do rosto ou do objeto principal.
 - Há um fundo atrás de tudo, sem vazio preto.
 - A sombra existe e não aparece cortada.

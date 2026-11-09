@@ -3,10 +3,11 @@
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
 import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+import { WIDTH, HEIGHT } from "./config.js";
 
 export { THREE };
-export const W = 1080;
-export const H = 1920;
+export const W = WIDTH;
+export const H = HEIGHT;
 export const FPS = 30;
 export const INK = "#17120e";
 

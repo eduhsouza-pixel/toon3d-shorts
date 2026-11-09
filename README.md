@@ -1,6 +1,6 @@
 # Toon3D Shorts
 
-Shorts verticais de cerca de 30 segundos em 3D toon, feitos só com código. Personagens, cenários, câmera, luz e legendas saem de Three.js dentro do [HyperFrames](https://hyperframes.heygen.com). Nenhum modelo de vídeo é usado, e cada render sai igual ao anterior.
+Shorts verticais de cerca de 30 segundos e mini episódios horizontais de até uns 6 minutos em 3D toon, feitos só com código. Personagens, cenários, câmera, luz e legendas saem de Three.js dentro do [HyperFrames](https://hyperframes.heygen.com). Nenhum modelo de vídeo é usado, e cada render sai igual ao anterior.
 
 ![Um quadro de cada plano do filme de exemplo](docs/img/relojoeiro-planos.jpg)
 

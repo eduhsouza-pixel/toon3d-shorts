@@ -1,6 +1,6 @@
 # Toon3D Shorts: manual para agentes de IA
 
-Este repositório produz Shorts verticais de cerca de 30 segundos em 3D toon, feitos só com código: Three.js dentro do HyperFrames. Nenhum modelo de vídeo é usado. Cada história é um filme determinístico que renderiza igual toda vez.
+Este repositório produz Shorts verticais de cerca de 30 segundos e mini episódios horizontais de até uns 6 minutos em 3D toon, feitos só com código: Three.js dentro do HyperFrames. Nenhum modelo de vídeo é usado. Cada história é um filme determinístico que renderiza igual toda vez.
 
 Vale para qualquer IA. Se você tem terminal, siga este arquivo. Se você só tem chat, siga `prompts/chat-sem-terminal.md`.
 
@@ -75,6 +75,6 @@ Sem argumentos, `node tools/story.mjs` lista todos os comandos. Em máquina sem 
 
 - `check` passa sem erros. Os avisos `canvas_content_at_edge` e `timeline_track_too_dense` são esperados neste formato.
 - Você olhou ao menos um quadro de cada plano e uma tira de movimento de cada chicote.
-- O MP4 tem 1080 x 1920, 30 fps, e o áudio fica perto de -14 LUFS com pico máximo de -1 dB.
+- O MP4 tem 1080 x 1920 no Short ou 1920 x 1080 no mini episódio, 30 fps, e o áudio fica perto de -14 LUFS com pico máximo de -1 dB.
 - `REVIEW.md` existe e diz com honestidade o que não foi conferido. Se você não consegue ouvir, escreva que o som foi medido e não ouvido.
 - A resposta final informa a pessoa sobre qualquer etapa pulada.

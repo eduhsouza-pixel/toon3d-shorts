@@ -52,6 +52,14 @@ O comando grava `assets/audio/narration-words.json` e lista índice, início e p
 
 Na primeira execução o modelo é baixado uma vez.
 
+## Mini episódio em 16:9
+
+Em `story.json`, defina `"width": 1920` e `"height": 1080`. Se a história foi criada antes de o kit aceitar outros tamanhos, rode `kit-sync` nela.
+
+Para o ritmo de conversa, use `fit <h> --keep 0.36`. O padrão corta pausas demais em texto longo: 357 s de voz bruta viraram 289 s, contra 315 s com `--keep 0.36`. Para segurar a pausa antes da frase final, some `--last 1.0 --last-at S`, com S em segundos do áudio bruto.
+
+A referência medida foi 924 palavras transcritas em 5:15. O render do mini de 2:43 levou 16 min, cerca de 6 min por minuto de filme, então rode em segundo plano.
+
 ## Legendas
 
 Em `story.json`, agrupe de 1 a 4 palavras: `[primeira, última, "texto"]`. O `build` calcula os tempos. Deixe de fora a frase que aparece escrita na cena.

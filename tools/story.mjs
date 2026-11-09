@@ -142,13 +142,13 @@ function renderIndex(s) {
     const fade = a.fadeOut ? ` data-fade-out="${a.fadeOut}"` : "";
     return `      <audio id="${a.id}" class="clip" src="${a.src}" data-start="${a.start}" data-duration="${a.duration}"${media} data-track-index="${a.track ?? 12}" data-volume="${a.volume ?? 1}"${fade}></audio>`;
   }).join("\n");
-  const d = s.duration, bg = s.background || "#1b1a22";
+  const d = s.duration, bg = s.background || "#1b1a22", W = s.width || 1080, H = s.height || 1920;
   return `<!doctype html>
 <!-- Gerado por tools/story.mjs a partir de story.json. Edite story.json. -->
 <html lang="${s.language || "pt"}">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=1080, height=1920" />
+    <meta name="viewport" content="width=${W}, height=${H}" />
     <script type="importmap">
       {
         "imports": {
@@ -160,14 +160,14 @@ function renderIndex(s) {
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
     <style>
       * { margin: 0; padding: 0; box-sizing: border-box; }
-      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: ${bg}; }
+      html, body { margin: 0; width: ${W}px; height: ${H}px; overflow: hidden; background: ${bg}; }
       #root { position: relative; width: 100%; height: 100%; overflow: hidden; }
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="${d}" data-width="1080" data-height="1920" data-fps="30">
-      <div id="world" class="clip" data-composition-id="world" data-composition-src="compositions/world.html" data-start="0" data-duration="${d}" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
-      <div id="captions" class="clip" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="${d}" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:2"></div>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="${d}" data-width="${W}" data-height="${H}" data-fps="30">
+      <div id="world" class="clip" data-composition-id="world" data-composition-src="compositions/world.html" data-start="0" data-duration="${d}" data-track-index="1" data-track-kind="graphics" data-width="${W}" data-height="${H}" style="z-index:1"></div>
+      <div id="captions" class="clip" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="${d}" data-track-index="2" data-track-kind="captions" data-width="${W}" data-height="${H}" style="z-index:2"></div>
 
 ${audio}
     </div>
@@ -181,7 +181,7 @@ ${audio}
 }
 
 function renderWorld(s) {
-  const d = s.duration, bg = s.background || "#1b1a22";
+  const d = s.duration, bg = s.background || "#1b1a22", W = s.width || 1080, H = s.height || 1920;
   return `<!-- Gerado por tools/story.mjs. A história fica em assets/world/film.js. -->
 <template>
   <style>
@@ -191,8 +191,8 @@ function renderWorld(s) {
     #root { position: absolute; inset: 0; background: ${bg}; }
     #world-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
   </style>
-  <div id="root" data-composition-id="world" data-width="1080" data-height="1920" data-duration="${d}">
-    <canvas id="world-canvas" width="1080" height="1920"></canvas>
+  <div id="root" data-composition-id="world" data-width="${W}" data-height="${H}" data-duration="${d}">
+    <canvas id="world-canvas" width="${W}" height="${H}"></canvas>
   </div>
   <script>
     window.__timelines = window.__timelines || {};
@@ -230,7 +230,7 @@ function captionTimes(s, dir) {
 
 function renderCaptions(s, dir) {
   const c = s.captions || {};
-  const d = s.duration;
+  const d = s.duration, W = s.width || 1080, H = s.height || 1920;
   const times = captionTimes(s, dir);
   const items = times.map((g, i) => `    <div id="cap-${i}" class="cap clip" data-start="${g.start}" data-duration="${round3(g.end - g.start)}" data-track-index="${(i % 2) + 1}"><span id="cap-${i}-t">${escapeHtml(g.text)}</span></div>`);
   const tweens = times.map((g, i) => `    tl.fromTo("#cap-${i}-t", { scale: 0.84, y: 10 }, { scale: 1, y: 0, duration: 0.11, ease: "back.out(2.4)" }, ${g.start});`);
@@ -238,20 +238,20 @@ function renderCaptions(s, dir) {
 <template>
   <style>
     #root { position: absolute; inset: 0; pointer-events: none; }
-    .cap { position: absolute; left: 0; right: 0; top: ${c.top ?? 1300}px; text-align: center; }
+    .cap { position: absolute; left: 0; right: 0; top: ${c.top ?? (W > H ? 905 : 1300)}px; text-align: center; }
     .cap span {
       display: inline-block;
       font-family: "${c.font || "Nunito"}", sans-serif;
       font-weight: 900;
-      font-size: ${c.fontSize ?? 66}px;
+      font-size: ${c.fontSize ?? (W > H ? 60 : 66)}px;
       line-height: 1.1;
       letter-spacing: 0.005em;
       color: #ffffff;
-      -webkit-text-stroke: ${c.stroke ?? 13}px #0c0a0a;
+      -webkit-text-stroke: ${c.stroke ?? (W > H ? 11 : 13)}px #0c0a0a;
       paint-order: stroke fill;
     }
   </style>
-  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920" data-duration="${d}">
+  <div id="root" data-composition-id="captions" data-width="${W}" data-height="${H}" data-duration="${d}">
 ${items.join("\n")}
   </div>
   <script>
@@ -299,7 +299,7 @@ function build(slug) {
   fs.writeFileSync(path.join(dir, "compositions", "world.html"), renderWorld(s), "utf8");
   fs.writeFileSync(path.join(dir, "compositions", "captions.html"), renderCaptions(s, dir), "utf8");
   fs.writeFileSync(path.join(dir, "assets", "world", "config.js"),
-    `// Gerado por tools/story.mjs a partir de story.json.\nexport const DURATION = ${s.duration};\nexport const TITLE = ${JSON.stringify(s.title)};\n`, "utf8");
+    `// Gerado por tools/story.mjs a partir de story.json.\nexport const DURATION = ${s.duration};\nexport const WIDTH = ${s.width || 1080};\nexport const HEIGHT = ${s.height || 1920};\nexport const TITLE = ${JSON.stringify(s.title)};\n`, "utf8");
   fs.writeFileSync(path.join(dir, "CREDITS.md"), renderCredits(s), "utf8");
   return dir;
 }

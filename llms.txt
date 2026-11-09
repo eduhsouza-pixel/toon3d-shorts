@@ -1,6 +1,6 @@
 # Toon3D Shorts
 
-> Shorts verticais de cerca de 30 segundos em 3D toon, feitos só com código (Three.js e HyperFrames), sem modelo de vídeo.
+> Shorts verticais de cerca de 30 segundos e mini episódios horizontais de até uns 6 minutos em 3D toon, feitos só com código (Three.js e HyperFrames), sem modelo de vídeo.
 
 ## Comece aqui
 

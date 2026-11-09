@@ -10,6 +10,7 @@ As coordenadas estão em unidades do mundo. O chão fica em `y = 0`. Um personag
 | `title` | texto | Título |
 | `language` | `pt` ou `en` | Idioma, usado pelo transcritor |
 | `duration` | número | Duração do filme em segundos |
+| `width`, `height` | número, opcional | Tamanho do vídeo em pixels. Padrão: 1080 x 1920. Mini episódio: 1920 x 1080 |
 | `background` | cor, opcional | Cor por trás do canvas |
 | `voice.name`, `voice.style` | texto | Voz e orientação de interpretação do TTS |
 | `audio` | lista | Sons da mistura, veja abaixo |
@@ -17,7 +18,7 @@ As coordenadas estão em unidades do mundo. O chão fica em `y = 0`. Um personag
 
 Cada item de `audio`: `id` (único), `src`, `start`, `duration`, `track`, `volume`, e opcionalmente `mediaStart` (segundo do arquivo em que o som começa) e `fadeOut` (segundos).
 
-`captions` aceita `top`, `fontSize`, `stroke`, `font`, `words` e `groups`. Cada grupo é `[primeiraPalavra, últimaPalavra, "texto"]`, com os índices do comando `words`, ou `{ "start": 0.2, "end": 2, "text": "..." }` quando ainda não há narração.
+`captions` aceita `top`, `fontSize`, `stroke`, `font`, `words` e `groups`. Cada grupo é `[primeiraPalavra, últimaPalavra, "texto"]`, com os índices do comando `words`, ou `{ "start": 0.2, "end": 2, "text": "..." }` quando ainda não há narração. Sem `top`, `fontSize` e `stroke`, o vertical usa 1300, 66 e 13, e o horizontal usa 905, 60 e 11.
 
 ## director.js
 
@@ -41,7 +42,7 @@ Cada item de `audio`: `id` (único), `src`, `start`, `duration`, `track`, `volum
 | Exportação | Uso |
 | --- | --- |
 | `THREE` | A biblioteca inteira |
-| `W`, `H`, `FPS`, `INK` | 1080, 1920, 30 e a cor do contorno |
+| `W`, `H`, `FPS`, `INK` | Largura e altura do vídeo, 30 e a cor do contorno |
 | `scene`, `camera`, `sun`, `hemi`, `fill` | Objetos globais |
 | `rng(seed)` | Devolve um gerador pseudoaleatório determinístico |
 | `clamp(x, a, b)`, `lerp(a, b, u)` | Matemática básica |
