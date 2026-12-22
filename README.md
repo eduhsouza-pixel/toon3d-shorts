@@ -59,4 +59,4 @@ O texto pronto para pedir uma história está em `prompts/nova-historia.md`.
 
 ## Licenças
 
-Este repositório é privado. Os componentes de terceiros estão em `THIRD_PARTY.md`, com o que falta verificar antes de torná-lo público. Sons CC BY exigem crédito onde o vídeo for publicado, e cada história gera o seu `CREDITS.md`.
+O código deste repositório está sob a licença MIT, em `LICENSE`. Os componentes de terceiros mantêm as próprias licenças, listadas em `THIRD_PARTY.md`. Sons CC BY exigem crédito onde o vídeo for publicado, e cada história gera o seu `CREDITS.md`.

@@ -17,6 +17,6 @@
 
 Link da licença: https://creativecommons.org/licenses/by/4.0/
 
-## Antes de tornar o repositório público
+## Som próprio
 
-`click.mp3` veio da biblioteca de efeitos do HyperFrames, e os termos de redistribuição não foram verificados. Confirme esses termos ou troque o arquivo por um som CC0.
+`click.mp3` foi sintetizado por código para este kit e está em CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/

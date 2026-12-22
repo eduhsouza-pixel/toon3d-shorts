@@ -2,6 +2,7 @@
   "name": "toon3d-shorts",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "Shorts verticais em 3D toon feitos só com código, sem modelo de vídeo.",
   "engines": { "node": ">=22" },
